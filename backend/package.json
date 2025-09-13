@@ -1,0 +1,14 @@
+{
+  "name": "dex-arbitrage-backend",
+  "version": "1.0.0",
+  "description": "DEX Arbitrage Bot Backend",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "axios": "^1.12.1",
+    "ethers": "^6.15.0",
+    "express": "^4.21.2"
+  }
+}
